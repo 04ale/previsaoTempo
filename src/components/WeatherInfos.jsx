@@ -13,7 +13,7 @@ function WeatherInfos({ weather }) {
   }
 
   return (
-    <div className="flex flex-col justify-center py-5 items-center border-1 border-blue-200 w-25/30 rounded-lg bg-white shadow-md gap-5">
+    <div className="flex flex-col justify-center py-5 items-center border-1 border-blue-200 w-29/30 rounded-lg bg-white shadow-md gap-5">
       <h2 className="font-bold text-3xl">{weather.name}</h2>
       <div className="flex items-center justify-center">
         <img
